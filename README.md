@@ -2,7 +2,7 @@
 
 A lightweight, modular Entity Component System (ECS) for the [Carp language](https://github.com/carp-lang/Carp).
 
-Built on top of the `SparseSet` and `Handle` modules from
+Built on top of the `SparseSet`, `StablePool`, and `Handle` modules from
 [carp-collections](https://github.com/carpentry-org/carp-collections).
 
 > **Status: does not build.** The API is written against `defprotocol` and
